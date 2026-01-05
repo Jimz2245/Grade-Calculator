@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Grade Calculator",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

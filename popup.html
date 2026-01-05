@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GPA Tracker</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="popup.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Grade Calculator</h1>
+        
+        <form id="class-form">
+            <input type="text" id="classNameInput" placeholder="Add Class (e.g. Math)" required>
+            <button type="submit">Add Class</button>
+        </form>
+        
+        <div id="class-list"></div>
+
+        <hr>
+
+        <div id="scale-section" style="display: none;">
+            <h2 id="current-class-title">Select a class</h2>
+            <div id="final-grade-display">Total Grade: 0.00%</div>
+            
+            <form id="gpa-form">
+                <input type="text" id="name" placeholder="Category (e.g. Exams)" required>
+                <input type="number" id="scale" placeholder="Weight %" required>
+                <button type="submit">Add Scale</button>
+            </form>
+            
+            <div id="result"></div>
+            <button id="delete-class-btn" style="background-color: #e74c3c; margin-top: 20px;">Delete Current Class</button>
+        </div>
+        
+        <div id="no-class-msg" style="text-align: center; color: #7f8c8d; margin-top: 20px;">
+            Add or select a class to begin tracking.
+        </div>
+    </div>
+
+</body>
+</html>
